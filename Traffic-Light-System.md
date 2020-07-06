@@ -9,5 +9,5 @@ Here you define how the traffic light comes from red to green or from green to r
 # Traffic Light
 Here you define each light (red, yellow, green) references to the mesh renderer (for emission textures) and lights. The switch between lights is smooth, see switch curve and speed.
 
-#Traffic Light Controller
+# Traffic Light Controller
 Here you define the phases of a cross. The steps are executed in defined order and continues after given waiting time. For each step you can define one or more traffic lights they should switch to given color. On the end the cycle restarts.
